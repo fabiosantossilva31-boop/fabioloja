@@ -1,0 +1,38 @@
+/* ==========================================================================
+   CONFIGURAÇÕES GERAIS E RESET
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --bg-preto: #0a0a0a;          /* Fundo preto principal */
+    --bg-card: #141414;           /* Fundo dos cartões de produto */
+    --dourado: #d4af37;           /* Dourado principal */
+    --dourado-claro: #f3e5ab;     /* Dourado suave para textos/halls */
+    --dourado-gradiente: linear-gradient(135deg, #b38728, #fbf5b7, #daa520, #aa771c);
+    --texto-branco: #ffffff;
+    --texto-cinza: #a0a0a0;
+}
+
+body {
+    background-color: var(--bg-preto);
+    color: var(--texto-branco);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.3s ease;
+}
+
+/* ==========================================================================
+   CABEÇALHO / NAVBAR
+   ========================================================================== */
+header {
+    background-color: rgba(10, 10, 10, 0.95);
+    border-bottom: 2px
